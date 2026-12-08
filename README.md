@@ -1,4 +1,4 @@
-[![Typing SVG](https://readme-typing-svg.herokuapp.com?color=%23A020F0&size=28&center=false&vCenter=true&width=500&lines=Olá,+eu+sou+a+Bárbara+Valle!)](https://git.io/typing-svg)
+## Bárbara Valle
 
 ![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
 ![Pandas](https://img.shields.io/badge/Pandas-150458?logo=pandas&logoColor=white)
@@ -7,9 +7,9 @@
 ![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?logo=streamlit&logoColor=white)
 ![MySQL](https://img.shields.io/badge/MySQL-005C84?logo=mysql&logoColor=white)
 
-### Cientista de Dados Júnior | Regressão, Classificação e Clustering | Python & SQL
+### Cientista de Dados Júnior | Modelagem Estatística e Machine Learning | Python e SQL
 
-Engenheira de Produção, cursando MBA em Data Science & Analytics (USP/Esalq, previsão de conclusão em jun/2027). Foco em modelagem estatística e machine learning clássico aplicados a dados públicos e a um caso de fraude com dados simulados. Atuo como Data & AI Analyst — QA na Systa Systems.
+Engenheira de Produção, cursando MBA em Data Science & Analytics (USP/Esalq, previsão de conclusão em jun/2027). Foco em modelagem estatística e machine learning clássico aplicados a dados públicos e a um caso de fraude com dados simulados. Na Systa Systems, atuo como Data & AI Analyst (QA): avalio a qualidade de um produto de IA que lê documentos financeiros, valido APIs e acompanho métricas dos logs.
 
 #### Projetos
 
@@ -26,7 +26,7 @@ Engenheira de Produção, cursando MBA em Data Science & Analytics (USP/Esalq, p
 
 - **Supervisionado:** regressão logística e linear múltipla (testes de significância, multicolinearidade, stepwise, Box-Cox) e classificação com árvores e gradient boosting (validação temporal, métricas para classe rara, limiar por custo de negócio)
 - **Não supervisionado:** clusterização (K-Means, hierárquica) e Análise de Correspondência Múltipla (ACM)
-- **Estatística aplicada:** análise exploratória e testes de normalidade
+- **Estatística aplicada:** análise exploratória, testes de normalidade e de hipóteses e controle estatístico de processo (base da Engenharia de Produção)
 
 #### Stack
 
