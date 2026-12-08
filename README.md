@@ -34,10 +34,6 @@ Engenheira de Produção, cursando MBA em Data Science & Analytics (USP/Esalq, p
 - **Dados:** SQL (MySQL), SQLAlchemy, DuckDB, ETL, Apache Airflow
 - **Ambiente:** Git, Linux (WSL2/Ubuntu), Conda
 
-#### Contato
-
-[LinkedIn](https://www.linkedin.com/in/barbara-valente-silveira-valle/)
-
 <picture align="center">
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/bavsvalle/bavsvalle/output/github-contribution-grid-snake-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/bavsvalle/bavsvalle/output/github-contribution-grid-snake.svg">
