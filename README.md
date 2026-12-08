@@ -9,7 +9,7 @@
 
 ### Cientista de Dados Júnior | Modelagem Estatística e Machine Learning | Python e SQL
 
-Engenheira de Produção, cursando MBA em Data Science & Analytics (USP/Esalq, previsão de conclusão em jun/2027). Foco em modelagem estatística e machine learning clássico aplicados a dados públicos e a um caso de fraude com dados simulados. Na Systa Systems, atuo como Data & AI Analyst (QA): avalio a qualidade de um produto de IA que lê documentos financeiros, valido APIs e acompanho métricas dos logs.
+Engenheira de Produção, cursando MBA em Data Science & Analytics (USP/Esalq, previsão de conclusão em jun/2027). Foco em modelagem estatística e machine learning clássico aplicados a dados públicos e a um caso de fraude com dados simulados. Na Systa Systems, atuo como Engenheira de Software Júnior (Dados, IA e QA): avalio a qualidade de um produto de IA que lê documentos financeiros, valido APIs e acompanho métricas dos logs.
 
 #### Projetos
 
