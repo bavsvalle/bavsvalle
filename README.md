@@ -14,10 +14,11 @@ Engenheira de Produção, cursando MBA em Data Science & Analytics (USP/Esalq, p
 #### Projetos
 
 1. **Regressão Logística: Risco de Encerramento no Varejo (Crédito)**: coorte de 1,9 milhão de estabelecimentos (amostra de 60 mil), detecção de vazamento de dado, teste de Wald e stepwise manual. [Código](https://github.com/bavsvalle/supervised-learning-varejo-logistica)
-2. **Regressão Linear Múltipla: Matéria-Prima do Biodiesel**: stepwise, multicolinearidade, Box-Cox e app em Streamlit. [Código](https://github.com/bavsvalle/supervised-learning-biodiesel-regressao)
-3. **Clusterização e ACM: Biodiesel**: K-Means, hierárquico e Análise de Correspondência Múltipla. [Clusterização](https://github.com/bavsvalle/unsupervised-learning-clustering) · [ACM](https://github.com/bavsvalle/unsupervised-learning-biodiesel-acm)
-4. **Clusterização no Desmatamento (em andamento)**: clusterização concluída; modelagem multinível em desenvolvimento (TCC do MBA).
-5. **ETL com API REST e MySQL**: pipeline com views, procedures e consultas analíticas. [Código](https://github.com/bavsvalle/etl-api-livros)
+2. **Classificação de Fraude em Transações de Cartão**: gradient boosting treinado em 523 mil transações, limiar escolhido por custo de negócio e validação fora do tempo (teste em dezembro, PR-AUC 0,625). [Código](https://github.com/bavsvalle/case-fraude)
+3. **Regressão Linear Múltipla: Matéria-Prima do Biodiesel**: stepwise, multicolinearidade, Box-Cox e app em Streamlit. [Código](https://github.com/bavsvalle/supervised-learning-biodiesel-regressao)
+4. **Clusterização e ACM: Biodiesel**: K-Means, hierárquico e Análise de Correspondência Múltipla. [Clusterização](https://github.com/bavsvalle/unsupervised-learning-clustering) · [ACM](https://github.com/bavsvalle/unsupervised-learning-biodiesel-acm)
+5. **Clusterização no Desmatamento (em andamento)**: clusterização concluída; modelagem multinível em desenvolvimento (TCC do MBA).
+6. **ETL com API REST e MySQL**: pipeline com views, procedures e consultas analíticas. [Código](https://github.com/bavsvalle/etl-api-livros)
 
 #### Foco em modelagem
 
