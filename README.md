@@ -26,12 +26,12 @@ Engenheira de Produção, cursando MBA em Data Science & Analytics (USP/Esalq, p
 
 - **Supervisionado:** regressão logística e linear múltipla (testes de significância, multicolinearidade, stepwise, Box-Cox) e classificação com árvores e gradient boosting (validação temporal, métricas para classe rara, limiar por custo de negócio)
 - **Não supervisionado:** clusterização (K-Means, hierárquica) e Análise de Correspondência Múltipla (ACM)
-- **Estatística aplicada:** análise exploratória, testes de hipóteses e de normalidade, controle estatístico de processo
+- **Estatística aplicada:** análise exploratória e testes de normalidade
 
 #### Stack
 
 - **Python:** Pandas, NumPy, Scikit-learn, Statsmodels, Matplotlib, Seaborn, SciPy, Plotly, Prince, Streamlit
-- **Dados:** SQL (PostgreSQL, MySQL), SQLAlchemy, DuckDB, ETL, Apache Airflow
+- **Dados:** SQL (MySQL), SQLAlchemy, DuckDB, ETL, Apache Airflow
 - **Ambiente:** Git, Linux (WSL2/Ubuntu), Conda
 
 #### Contato
